@@ -12,7 +12,6 @@ public class Categoria {
     private String codigo;      // Ex: "RESIDENCIAL"
     private String nome;        // Ex: "Residencial"
 
-    // Construtores
     public Categoria() {}
 
     public Categoria(String codigo, String nome) {
@@ -20,7 +19,6 @@ public class Categoria {
         this.nome = nome;
     }
 
-    // Getters e Setters (mínimo)
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 

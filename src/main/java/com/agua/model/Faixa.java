@@ -14,13 +14,13 @@ public class Faixa {
     @JoinColumn(name = "categoria_id")
     private Categoria categoria;
 
-    private Integer minConsumo;     // Ex: 0
-    private Integer maxConsumo;     // Ex: 10 (pode ser null)
-    private BigDecimal precoPorM3;  // Ex: 5.00
-    private BigDecimal tarifaFixa;  // Ex: 20.00
+    private Integer minConsumo;
+    private Integer maxConsumo;
+    private BigDecimal precoPorM3;
+    private BigDecimal tarifaFixa;
     private Integer ordem;          // 1, 2, 3...
 
-    // Getters e Setters (mínimo)
+
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
